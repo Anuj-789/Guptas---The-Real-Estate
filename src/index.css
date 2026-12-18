@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ivory text-forest-900 font-body antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display;
+}
+
+::selection {
+  background: #C6A664;
+  color: #08261d;
+}
+
+.container-custom {
+  @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-12;
+}
+
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 bg-gold px-7 py-3.5 text-sm font-bold uppercase tracking-[0.16em] text-forest-950 transition hover:bg-gold-light;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 border border-gold/70 px-7 py-3.5 text-sm font-bold uppercase tracking-[0.16em] text-ivory transition hover:bg-gold hover:text-forest-950;
+}
+
+.eyebrow {
+  @apply text-xs font-bold uppercase tracking-[0.3em] text-gold-dark;
+}
+
+.input-field {
+  @apply w-full border border-forest-200 bg-white px-4 py-3.5 text-sm outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/20;
+}
+
+.swiper-pagination-bullet {
+  background: #C6A664 !important;
+  opacity: 0.45 !important;
+}
+.swiper-pagination-bullet-active {
+  opacity: 1 !important;
+  width: 26px !important;
+  border-radius: 4px !important;
+}
