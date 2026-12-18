@@ -1,250 +1,294 @@
-<span style="color:#0f3d2e">Guptas</span> <span style="color:#C6A664">Real Estate & Properties</span> — Premium Property Website
-
 <p align="center">
-<img src="public/logo.svg" alt="Guptas Real Estate Logo" width="220"/>
+  <img src="public/logo.svg" alt="Guptas Real Estate & Properties" width="420"/>
 </p>
 
-<h1 align="center">
-<span style="color:#0f3d2e">Guptas Real Estate</span>
-</h1>
+<h1 align="center">Guptas Real Estate & Properties</h1>
+
+<p align="center"><em>Building Legacies. Creating Homes.</em></p>
 
 <p align="center">
-<strong>Building Legacies. Creating Homes.</strong>
+  <a href="https://guptasrealestates.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Site-0f3d2e?style=for-the-badge&logo=vercel&logoColor=C6A664" alt="Live Demo"/></a>
+  <img src="https://img.shields.io/badge/React-18-0f3d2e?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-6-0f3d2e?style=for-the-badge&logo=vite&logoColor=C6A664" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Tailwind-3-0f3d2e?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS"/>
 </p>
 
-<p align="center">
-A modern and elegant platform to explore residential and commercial properties.
-</p>
+---
 
-<p align="center">
-<a href="https://guptasrealestates.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Website-Visit%20Now-0f3d2e?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Website"/>
-</a>
-</p>
+## 📖 About the Project
 
-<p align="center">
+**Guptas Real Estate & Properties** is a premium, traditional-luxury real estate website built to showcase residential and commercial properties with a smooth, elegant browsing experience.
 
-!React !Vite !Tailwind CSS !JavaScript
+The site is a fully front-end application. There is **no custom backend and no database**. Saved properties are stored in the browser with `localStorage`, and the contact form sends enquiries straight to the business owner's inbox through the [MyMail](https://mymail-alpha.vercel.app/) email API.
 
-</p>
+> **Founder & Owner:** Anuj Gupta
+> **Live Website:** [guptasrealestates.vercel.app](https://guptasrealestates.vercel.app/)
 
-<p align="center">
+---
 
-!React Router !Framer Motion !Swiper !Vercel
+## ✨ Features
 
-</p>
+- 🏡 **Property listings** with photos, price, location, bedrooms, bathrooms and area
+- 🔍 **Search, filter and sort** by name, location, property type and price
+- 🖼️ **Property details page** with an image slider, amenities and an enquiry form
+- ❤️ **Save favourite properties**, remembered in the browser through `localStorage`
+- 📬 **Contact and enquiry forms** that deliver an HTML email to the owner using MyMail
+- ✅ **Form validation** for name, phone, email and message, with loading and error states
+- 🎞️ **Smooth animations** and a hero slider
+- 📱 **Fully responsive** layout for mobile, tablet and desktop
+- 🎨 **Traditional luxury design** in Forest Green, Ivory and Gold
+- ⚡ **Fast and lightweight** thanks to Vite
 
-🌐 Live Project
-🏡 Guptas Real Estate & Properties
+---
 
-Website: https://guptasrealestates.vercel.app/
+## 🎨 Design System
 
-Founder & Owner: Anuj Gupta
+| Item | Value |
+| --- | --- |
+| Style | Traditional Luxury |
+| Main colours | Forest Green `#0f3d2e`, Ivory `#F8F5EE`, Gold `#C6A664` |
+| Heading font | Playfair Display |
+| Body font | Lato |
+| Tagline | Building Legacies. Creating Homes. |
 
-✨ About The Project
+---
 
-Guptas Real Estate is a premium property website built with React and Vite.
+## 🛠️ Tech Stack
 
-It helps visitors explore residential and commercial properties through a clean, modern and easy-to-use interface.
+| Category | Technology |
+| --- | --- |
+| Framework | React.js + Vite |
+| Styling | Tailwind CSS |
+| Routing | React Router DOM |
+| Animation | Framer Motion |
+| Icons | Lucide React |
+| Sliders | Swiper.js |
+| Forms | React Hook Form |
+| Storage | Browser `localStorage` |
+| Email delivery | [MyMail](https://mymail-alpha.vercel.app/) API |
+| Hosting | Vercel |
+| Version control | Git and GitHub |
 
-The website uses a traditional luxury design with Forest Green, Ivory and Gold colours.
+---
 
-⭐ Main Features
-🏡 Browse residential and commercial properties.
-🔍 Search properties by name and location.
-🎯 Filter and sort property listings.
-🖼️ View property images and details.
-❤️ Save favourite properties.
-📬 Send property enquiries through email.
-📱 Responsive design for all devices.
-🎞️ Smooth animations and image sliders.
-✅ Form validation and error handling.
-💾 Save favourite properties using localStorage.
-📄 Website Pages
-Page	Description
-Home	Hero section and featured properties
-Properties	Browse and filter properties
-Property Details	Images, amenities and enquiry form
-About Us	Company information
-Services	Real estate services
-Our Projects	Project listings
-Contact Us	Contact details and enquiry form
-🎨 Design & Theme
+## 📄 Pages
 
-The website follows a traditional luxury design.
+| Page | Route | Description |
+| --- | --- | --- |
+| Home | `/` | Hero slider, featured properties, about teaser and services |
+| Properties | `/properties` | Full listing with search, filter and sort |
+| Property Details | `/properties/:id` | Gallery, amenities, description and enquiry form |
+| About Us | `/about` | Company story, values and founder message |
+| Services | `/services` | What Guptas offers and how the process works |
+| Our Projects | `/projects` | Completed, ongoing and upcoming projects |
+| Contact Us | `/contact` | Contact details and enquiry form |
+| Not Found | `*` | Friendly 404 page |
 
-Brand Colours
-Colour	Code
-Forest Green	#0f3d2e
-Ivory	#F8F5EE
-Gold	#C6A664
-Fonts
-Playfair Display – Headings
-Lato – Body Text
-🛠️ Technology Stack
-Technology	Purpose
-React 18	Frontend development
-Vite 6	Fast development and build
-Tailwind CSS 3	Website styling
-React Router DOM	Page navigation
-Framer Motion	Animations
-Lucide React	Icons
-Swiper.js	Image sliders
-React Hook Form	Form handling
-localStorage	Save favourite properties
-MyMail API	Email delivery
-Vercel	Website hosting
-📬 Contact Form & Email System
+---
 
-The website uses the MyMail API to send property enquiries directly to the owner's inbox.
+## 📁 Project Structure
 
-How It Works
-text
-Visitor fills the form
-        ↓
-Form validation
-        ↓
-Send API request
-        ↓
-MyMail Email API
-        ↓
-Email template processing
-        ↓
-Owner receives enquiry
-
-API Endpoint
-http
-POST https://mymail-backend.vercel.app/api/email/send
-
-Form Details
-Customer name
-Phone number
-Email address
-Message
-Property name (when applicable)
-
-Email delivery is powered by MyMail.
-
-📁 Project Structure
-text
+```text
 Guptas-Real-Estate/
-│
 ├── public/
 │   ├── favicon.svg
 │   ├── logo.svg
 │   └── images/
-│
 ├── src/
 │   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Footer.jsx
+│   │   ├── PropertyCard.jsx
+│   │   ├── EnquiryForm.jsx
+│   │   ├── SectionHeading.jsx
+│   │   └── ScrollToTop.jsx
 │   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Properties.jsx
+│   │   ├── PropertyDetails.jsx
+│   │   ├── About.jsx
+│   │   ├── Services.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Contact.jsx
+│   │   └── NotFound.jsx
 │   ├── data/
+│   │   └── properties.js
 │   ├── context/
+│   │   └── FavoritesContext.jsx
 │   ├── hooks/
 │   ├── utils/
+│   │   ├── api.js
+│   │   └── images.js
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
-│
 ├── .env.example
 ├── .gitignore
 ├── index.html
 ├── package.json
+├── postcss.config.js
 ├── tailwind.config.js
-├── vite.config.js
-└── vercel.json
+├── vercel.json
+└── vite.config.js
+```
 
-⚙️ Getting Started
-1. Clone Repository
-bash
+---
+
+## 📬 How the Contact Form Works
+
+The site has no backend of its own. When a visitor submits the enquiry form, the data goes directly to the **MyMail** email API, which renders a branded HTML template and sends it to the business inbox.
+
+```text
+Visitor fills form
+        │
+        ▼
+React Hook Form validates the data
+        │
+        ▼
+POST  /api/email/send   (MyMail API, x-api-key header)
+        │
+        ▼
+MyMail fills the HTML template and sends the email
+        │
+        ▼
+Owner receives the enquiry in the inbox
+```
+
+**Request format**
+
+```json
+{
+  "to": "owner@example.com",
+  "data": {
+    "name": "Customer name",
+    "phone": "Customer phone",
+    "email": "customer@example.com",
+    "message": "[Property: The Ivory Villa] Customer message"
+  }
+}
+```
+
+**Email template variables:** `{{name}}`, `{{phone}}`, `{{email}}`, `{{message}}`
+
+MyMail is another project built by the same developer: [mymail-alpha.vercel.app](https://mymail-alpha.vercel.app/)
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18 or higher
+- npm
+- A MyMail API key
+
+### Installation
+
+```bash
+# 1. Clone the repository
 git clone https://github.com/Anuj-789/Guptas---The-Real-Estate.git
 
-2. Open Project
-bash
+# 2. Move into the project folder
 cd Guptas---The-Real-Estate
 
-3. Install Dependencies
-bash
+# 3. Install dependencies
 npm install
+```
 
-4. Environment Variables
+### Environment variables
 
-Create a .env file in the project root.
+Copy `.env.example` to a new file named `.env` in the project root and fill in your values:
 
-env
+```env
 VITE_MYMAIL_URL=https://mymail-backend.vercel.app/api/email/send
 VITE_MYMAIL_KEY=your_mymail_api_key
-VITE_MYMAIL_TO=your_email@example.com
+VITE_MYMAIL_TO=owner@example.com
+```
 
+> The `.env` file is ignored by Git. Never commit your API key.
 
-Never commit your .env file or expose your API key in a public repository. For production, keep private API credentials on the server rather than using VITE_ variables.
+### Run locally
 
-5. Start Development Server
-bash
+```bash
 npm run dev
+```
 
-6. Build Project
-bash
+Open the local URL shown in the terminal, usually `http://localhost:5173`.
+
+### Build for production
+
+```bash
 npm run build
+npm run preview
+```
 
-🚀 Deployment
+---
 
-The website is hosted on Vercel.
+## 🌐 Deployment on Vercel
 
-Deployment Steps
-Push the project to GitHub.
-Import the repository into Vercel.
-Configure the required environment variables.
-Deploy the project.
-Your website is ready!
+1. Push the project to GitHub.
+2. Import the repository in [Vercel](https://vercel.com).
+3. Add the three `VITE_MYMAIL_*` environment variables in the project settings.
+4. Click **Deploy**.
 
-Live Website: https://guptasrealestates.vercel.app/
+The included `vercel.json` rewrites every route to `index.html`, so direct links and page refreshes work with React Router:
 
-💾 Data Storage
+```json
+{
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
+```
 
-The project uses browser localStorage to remember saved favourite properties.
+Every push to the `main` branch triggers a fresh deployment automatically.
 
-There is currently no custom database or property management backend.
+---
 
-Property information is maintained in the project's local data files.
+## 🔧 Customisation
 
-🛣️ Future Improvements
-Admin dashboard
-Property management system
-Interactive property maps
-EMI calculator
-Hindi and English language support
-WhatsApp enquiry button
-Database integration
-🏆 Project Highlights
-text
-╔══════════════════════════════════════╗
-║       🏡 GUptas Real Estate           ║
-╠══════════════════════════════════════╣
-║                                      ║
-║  🏠 Property Listings                ║
-║  🔍 Search & Filters                  ║
-║  🖼️ Property Details                 ║
-║  ❤️ Favourite Properties             ║
-║  📬 Email Enquiries                   ║
-║  🎞️ Smooth Animations                ║
-║  📱 Responsive Design                 ║
-║  🎨 Luxury UI                         ║
-║                                      ║
-╚══════════════════════════════════════╝
+- **Properties:** edit `src/data/properties.js` to add, remove or change listings.
+- **Images:** replace the image URLs in `src/data/properties.js` and `src/utils/images.js` with your own photography.
+- **Colours and fonts:** adjust the theme in `tailwind.config.js`.
+- **Company details:** update the phone, email and address in `Navbar.jsx`, `Footer.jsx` and `Contact.jsx`.
 
-🤝 Contributing
+> Property listings, prices and statistics are sample content. Verify all business claims and details before using the site commercially.
 
-Suggestions, feedback and contributions are welcome.
+---
 
-Feel free to open an issue or submit a pull request.
+## 🗺️ Roadmap
 
-📞 Contact & Community
-Founder: Anuj Gupta
-Phone: +91 7480982980
-Email: anuj437795@gmail.com
-Website: https://guptasrealestates.vercel.app/
-GitHub: Anuj-789
-🔗 Connect With Me
+- [ ] Admin dashboard to manage listings
+- [ ] Map view for properties
+- [ ] EMI calculator
+- [ ] Hindi and English language toggle
+- [ ] WhatsApp enquiry button
+
+---
+
+# 🙏 Thank You!
+
+Thank you for taking the time to check out this project. Your interest, feedback, and contributions are always appreciated.
+
+If you have any suggestions, find a bug, or want to contribute, feel free to open an issue or submit a pull request.
+
+**Let's make this project better together!**
+
+Stay connected and happy coding! 🚀
+
+---
+
+# 📞 Contact & Community
+
+You can easily connect with **Guptas Real Estate & Properties** and provide feedback:
+
+* **Call / Phone:** 📞 +91 7480982980
+* **Email:** 📧 [anuj437795@gmail.com](mailto:anuj437795@gmail.com)
+* **Website:** 🌐 [guptasrealestates.vercel.app](https://guptasrealestates.vercel.app/)
+* **GitHub:** 👉 [Anuj-789](https://github.com/Anuj-789)
+* **LinkedIn:** 👉 [Connect](https://www.linkedin.com/in/gupta-a-549184327)
+
+---
+
+# 🔗 Connect with Me
 
 <p align="center">
 
@@ -262,14 +306,24 @@ GitHub: Anuj-789
 
 </p>
 
+---
+
 <h2 align="center">
-🌟 Thanks for Visiting Guptas Real Estate!
+  🌟 Thanks for checking out <span style="color:#C6A664">Guptas Real Estate</span>!
 </h2>
 
 <p align="center">
-<strong>Building Legacies. Creating Homes.</strong>
+  Hope you enjoyed exploring the project 😊
 </p>
 
 <p align="center">
-Built with ❤️ using React, Vite, Tailwind CSS and MyMail.
+  <strong>Built with ❤️, React, Vite, Tailwind CSS & a lot of 🚀</strong>
+</p>
+
+<p align="center">
+  🏡 <strong>Guptas — Building Legacies. Creating Homes.</strong>
+</p>
+
+<p align="center">
+  Email delivery powered by <a href="https://mymail-alpha.vercel.app/"><strong>MyMail</strong></a>
 </p>
