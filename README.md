@@ -4,8 +4,8 @@
 
 
 
-      <h2 font-size=30px>  R E A L   E S T A T E   &   P R O P E R T I E S <h2>
-```
+      R E A L   E S T A T E   &   P R O P E R T I E S 
+
 
 <h3 align="center">🏡 Building Legacies. Creating Homes. 🏡</h3>
 
