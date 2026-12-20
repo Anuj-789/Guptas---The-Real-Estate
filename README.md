@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/logo.svg" alt="Guptas Real Estate & Properties" width="460"/>
+  <img src="public/guptas-logo.gif" alt="Guptas Real Estate & Properties" width="460"/>
 </p>
 
 
