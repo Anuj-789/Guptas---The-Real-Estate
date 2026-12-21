@@ -51,9 +51,9 @@
 
 ## Pull container from docker
 
-👉 **[docker pull anuj789/guptas-realestate:latest]**
+👉 **docker pull anuj789/guptas-realestate:latest**
 
-👉 **docker run -d --name guptas-realestate -p 5173:5173 anuj789/guptas-realestate:latest **
+👉 **docker run -d --name guptas-realestate -p 5173:5173 anuj789/guptas-realestate:latest**
 
 ---
 
